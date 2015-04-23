@@ -1,0 +1,1 @@
+![](https://github.com/open-mpi/jenkins-aggregator/wiki/AggregatorClasses.png)
